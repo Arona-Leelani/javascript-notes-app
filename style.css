@@ -1,0 +1,368 @@
+/* ===========================
+   GOOGLE FONT
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:linear-gradient(135deg,#667eea,#764ba2);
+    min-height:100vh;
+    color:#333;
+}
+
+/* ===========================
+   CONTAINER
+=========================== */
+
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+}
+
+/* ===========================
+   HEADER
+=========================== */
+
+header{
+    padding:40px 0;
+    text-align:center;
+    color:#fff;
+}
+
+header h1{
+    font-size:2.6rem;
+    margin-bottom:10px;
+    font-weight:700;
+}
+
+header p{
+    opacity:.9;
+    font-size:1rem;
+}
+
+/* ===========================
+   MAIN
+=========================== */
+
+main{
+    display:grid;
+    grid-template-columns:350px 1fr;
+    gap:30px;
+    margin-bottom:40px;
+}
+
+/* ===========================
+   FORM SECTION
+=========================== */
+
+.form-section{
+    background:#fff;
+    padding:25px;
+    border-radius:18px;
+    box-shadow:0 12px 35px rgba(0,0,0,.15);
+    height:fit-content;
+}
+
+.form-section h2{
+    margin-bottom:20px;
+    color:#444;
+}
+
+.input-group{
+    margin-bottom:18px;
+}
+
+.input-group label{
+    display:block;
+    margin-bottom:8px;
+    font-weight:600;
+}
+
+.input-group input,
+.input-group textarea{
+    width:100%;
+    padding:14px;
+    border:2px solid #ddd;
+    border-radius:10px;
+    font-size:15px;
+    transition:.3s;
+    resize:none;
+}
+
+.input-group input:focus,
+.input-group textarea:focus{
+    outline:none;
+    border-color:#667eea;
+}
+
+.error{
+    display:block;
+    color:#e74c3c;
+    font-size:13px;
+    margin-top:6px;
+    min-height:18px;
+}
+
+/* ===========================
+   BUTTON
+=========================== */
+
+button{
+    width:100%;
+    border:none;
+    padding:15px;
+    border-radius:10px;
+    background:#667eea;
+    color:#fff;
+    font-size:16px;
+    cursor:pointer;
+    transition:.3s;
+    font-weight:600;
+}
+
+button:hover{
+    background:#5b6ee5;
+    transform:translateY(-2px);
+}
+
+/* ===========================
+   NOTES SECTION
+=========================== */
+
+.notes-section{
+    background:#fff;
+    border-radius:18px;
+    padding:25px;
+    box-shadow:0 12px 35px rgba(0,0,0,.15);
+}
+
+/* ===========================
+   SEARCH
+=========================== */
+
+.search-box{
+    display:flex;
+    align-items:center;
+    border:2px solid #ddd;
+    border-radius:10px;
+    overflow:hidden;
+    margin-bottom:20px;
+}
+
+.search-box i{
+    padding:15px;
+    color:#666;
+}
+
+.search-box input{
+    flex:1;
+    border:none;
+    padding:15px;
+    font-size:15px;
+}
+
+.search-box input:focus{
+    outline:none;
+}
+
+/* ===========================
+   INFO
+=========================== */
+
+.notes-info{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:25px;
+    flex-wrap:wrap;
+    gap:10px;
+}
+
+.notes-info h3{
+    color:#444;
+}
+
+.notes-info span{
+    background:#667eea;
+    color:#fff;
+    padding:8px 16px;
+    border-radius:30px;
+    font-size:14px;
+}
+
+/* ===========================
+   NOTES GRID
+=========================== */
+
+#notesContainer{
+    display:grid;
+    grid-template-columns:repeat(auto-fill,minmax(260px,1fr));
+    gap:20px;
+}
+
+/* ===========================
+   NOTE CARD
+=========================== */
+
+.note-card{
+    background:#f8f9ff;
+    border-left:6px solid #667eea;
+    border-radius:14px;
+    padding:18px;
+    box-shadow:0 6px 18px rgba(0,0,0,.08);
+    transition:.3s;
+    animation:fadeIn .35s ease;
+}
+
+.note-card:hover{
+    transform:translateY(-6px);
+}
+
+.note-card h3{
+    margin-bottom:12px;
+    color:#333;
+    word-wrap:break-word;
+}
+
+.note-card p{
+    line-height:1.6;
+    color:#555;
+    white-space:pre-wrap;
+    word-wrap:break-word;
+}
+
+.note-time{
+    margin-top:18px;
+    font-size:13px;
+    color:#777;
+}
+
+/* ===========================
+   ACTION BUTTONS
+=========================== */
+
+.note-actions{
+    display:flex;
+    gap:10px;
+    margin-top:18px;
+}
+
+.note-actions button{
+    flex:1;
+    padding:10px;
+    font-size:14px;
+}
+
+.edit-btn{
+    background:#27ae60;
+}
+
+.edit-btn:hover{
+    background:#219150;
+}
+
+.delete-btn{
+    background:#e74c3c;
+}
+
+.delete-btn:hover{
+    background:#cf3f33;
+}
+
+/* ===========================
+   EMPTY STATE
+=========================== */
+
+.empty{
+    grid-column:1/-1;
+    text-align:center;
+    padding:50px 20px;
+    color:#666;
+}
+
+.empty i{
+    font-size:60px;
+    margin-bottom:20px;
+    color:#bbb;
+}
+
+.empty h2{
+    margin-bottom:10px;
+}
+
+/* ===========================
+   FOOTER
+=========================== */
+
+footer{
+    text-align:center;
+    color:#fff;
+    padding:25px;
+    font-size:14px;
+}
+
+/* ===========================
+   ANIMATION
+=========================== */
+
+@keyframes fadeIn{
+
+    from{
+        opacity:0;
+        transform:translateY(20px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+@media(max-width:900px){
+
+    main{
+        grid-template-columns:1fr;
+    }
+
+}
+
+@media(max-width:600px){
+
+    header h1{
+        font-size:2rem;
+    }
+
+    .form-section,
+    .notes-section{
+        padding:20px;
+    }
+
+    #notesContainer{
+        grid-template-columns:1fr;
+    }
+
+    .note-actions{
+        flex-direction:column;
+    }
+
+    .notes-info{
+        flex-direction:column;
+        align-items:flex-start;
+    }
+
+}
